@@ -1,73 +1,76 @@
-# Hi, I'm Nabil Abu Assi 👋
+# Nabil Abu Assi
 
-**Backend & Full-Stack Software Engineer** focused on building **secure, scalable, and maintainable web systems** with **NestJS (TypeScript)**, **Node.js**, and **Laravel (PHP)**.
+**Backend & Full-Stack Software Engineer**  
+Building secure, scalable RESTful APIs and production web platforms with **NestJS (TypeScript)**, **Node.js**, and **Laravel (PHP)**.
 
-> 🟢 Currently open to **remote backend / full-stack roles** and **freelance projects**.
+> Open to remote Backend / Full-Stack engineering roles and freelance engagements.
 
----
+## About Me
 
-## 💻 About Me
-- Specialized in designing RESTful APIs, relational database schemas, and role-based access control (RBAC) for real-world business platforms.
-- Experienced in both **Arabic (RTL)** and **English** production interfaces using Next.js, React, and Tailwind CSS.
-- Focused on clean architecture, performance optimization, automated testing, and reliable deployments.
+I'm a software engineer focused on designing reliable backend architectures, relational database schemas, and maintainable full-stack applications. I work across both the Node.js ecosystem (NestJS, Express.js, TypeScript) and Laravel (PHP), delivering systems built to handle real business workflows—from multi-vendor commerce and delivery tracking to role-heavy healthcare platforms.
 
----
+Beyond the API layer, I build production-ready interfaces in **Arabic (RTL)** and **English** using Next.js, React, and Tailwind CSS, ensuring clean alignment between backend contracts and frontend experience.
 
-## 🛠 Tech Stack
+## Technical Expertise
 
-**Backend & Frameworks**  
-[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white]
-[https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white]
-[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white]
-[https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white]
+| Area | Technologies & Tools |
+| :--- | :--- |
+| **Backend & APIs** | NestJS, Node.js, Express.js, Laravel, RESTful API Design |
+| **Languages** | TypeScript, JavaScript (ES6+), PHP 8.3, SQL |
+| **Databases & ORM** | PostgreSQL, MySQL, MongoDB, TypeORM, Eloquent |
+| **Frontend** | Next.js, React, Tailwind CSS, RTL/LTR Localization |
+| **Security & Real-Time** | JWT, OAuth 2.0, Laravel Sanctum, RBAC, Laravel Reverb (WebSockets) |
+| **Testing & Tooling** | Pest PHP, Git & GitHub, Docker, Postman |
 
-**Languages & Frontend**  
-[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white]
-[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white]
-[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black]
-[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white]
+## Engineering Focus
 
-**Databases & Tools**  
-[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white]
-[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white]
-[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white]
-[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white]
-[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
-[https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white]
+- **Architecture & Maintainability:** Modular project structures, clear separation of concerns, strict typing with TypeScript, and clean, documented API contracts.
+- **Access Control & Security:** Multi-role authorization (RBAC), token-based authentication (JWT / Sanctum), and OAuth 2.0 integration.
+- **Data Modeling & Performance:** Normalized relational schemas, efficient query execution, pagination, and parallelized database operations where appropriate.
+- **Real-World Delivery:** End-to-end ownership from database design and API development to automated testing and user-facing dashboards.
 
----
+## Featured Projects
 
-## 📂 Featured Projects
+### Bring Market — Multi-Store E-Commerce & Delivery Platform
+*Active project* · **NestJS · TypeORM · PostgreSQL · Next.js · Tailwind CSS**
 
-### 1. Bring Market — Multi-Store E-Commerce & Delivery Platform
-- Designed and built a multi-vendor marketplace backend with order lifecycle tracking (store approval, driver assignment, pickup, and delivery).
-- Built Arabic RTL customer-facing order-tracking flows.
-- **Tech:** NestJS, TypeORM, PostgreSQL, Next.js, Tailwind CSS
+- Designed and implemented the backend architecture for a multi-vendor marketplace connecting stores, customers, and delivery drivers.
+- Modeled a complete 6-stage order lifecycle: store approval, driver selection, driver dispatch, pickup, and final delivery.
+- Built the Arabic RTL order-tracking experience pairing store status summaries with a structured horizontal delivery progress path.
 
-### 2. CareLink — Medical Clinic & Healthcare Management API
-- Engineered an enterprise-style RESTful API managing clinics with **8-role RBAC**, **28 models**, and **40+ migrations**.
-- Implemented authentication with Laravel Sanctum and Google OAuth 2.0, real-time events via Laravel Reverb, and automated tests using Pest PHP.
-- **Tech:** Laravel, PHP 8.3, PostgreSQL / MySQL, Sanctum, Reverb, Pest PHP
+### CareLink — Medical Clinic & Healthcare Management API
+*Backend System* · **Laravel · PHP 8.3 · PostgreSQL / MySQL · Sanctum · Reverb · Pest PHP**
 
-### 3. [Real Estate Management System](https://github.com/nabil-assi/Real-Estate-System)
+- Engineered a comprehensive healthcare management RESTful API supporting **8 distinct roles** (Admin, Doctor, Patient, Receptionist, Lab Technician, Radiologist, Pharmacist, and Inventory Manager).
+- Architected a relational schema with **28 models** and **40+ migrations** covering clinical workflows, lab/radiology operations, pharmacy, and inventory.
+- Integrated Laravel Sanctum with Google OAuth 2.0 for authentication, Laravel Reverb for real-time updates, and Pest PHP for automated testing.
+
+### [Real Estate Management System](https://github.com/nabil-assi/Real-Estate-System)
+*Backend System* · **Node.js · Express.js · MySQL · JWT**
+
 - Built a full CRUD REST API to manage properties, tenants, and lease contracts.
-- Implemented JWT authentication and parallelized database queries to reduce response times.
-- **Tech:** Node.js, Express.js, MySQL, JWT
+- Implemented JWT-based authentication and protected route middleware.
+- Optimized multi-query endpoints by running independent database operations concurrently to reduce response latency.
 
-### 4. [Smart Medicine Platform](https://github.com/nabil-assi/Smart-medicine-platform)
-- Backend system for pharmacy inventory, sales, and order processing with role-based access control.
-- **Tech:** Node.js, Express.js, MongoDB, JWT
+### [Smart Medicine Platform](https://github.com/nabil-assi/Smart-medicine-platform)
+*Backend System* · **Node.js · Express.js · MongoDB · JWT**
 
-### 5. [Booking System](https://github.com/nabil-assi/booking-system)
-- REST API supporting booking workflows, secure JWT authentication, and granular role permissions.
-- **Tech:** Node.js, Express.js, MongoDB
+- Developed a pharmacy store and management backend covering inventory, sales, and order processing workflows.
+- Enforced role-based access control and authenticated access across administrative and store endpoints.
 
----
+### [Booking System](https://github.com/nabil-assi/booking-system)
+*Backend System* · **Node.js · Express.js · MongoDB · JWT**
 
-## 📫 Let's Connect
+- Designed a REST API supporting reservation workflows with secure signup/login authentication.
+- Implemented granular role-based permissions to separate user and administrative actions.
 
-[[https://img.shields.io/badge/Email-nonomassi270%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white]](mailto:nonomassi270@gmail.com)
-[[https://img.shields.io/badge/LinkedIn-Nabil_Abu_Assi-0A66C2?style=flat-square&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/nabil-abu-assi-b942b9391)
-[[https://img.shields.io/badge/GitHub-nabil--assi-181717?style=flat-square&logo=github&logoColor=white]](https://github.com/nabil-assi)
+## Currently
+
+- Expanding **Bring Market** with richer vendor, driver, and real-time order management features.
+- Refining backend engineering practices around modular TypeScript services, automated testing, and scalable PostgreSQL design.
+
+## Contact
+
+- **Email:** [nonomassi270@gmail.com](mailto:nonomassi270@gmail.com)
+- **LinkedIn:** [linkedin.com/in/nabil-abu-assi-b942b9391](https://www.linkedin.com/in/nabil-abu-assi-b942b9391)
+- **GitHub:** [github.com/nabil-assi](https://github.com/nabil-assi)
